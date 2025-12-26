@@ -77,3 +77,13 @@ The application provides a menu-driven interface with the following options:
 - **Exception Handling**: Custom exceptions for entity not found and invalid input
 - **Data Persistence**: In-memory storage using ArrayList collections
 - **Clean Code**: Modular design with clear separation of responsibilities
+
+## Contributing
+
+To contribute to this project:
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Make your changes and commit: `git commit -m "Add your feature"`
+4. Push to the branch: `git push origin feature/your-feature`
+5. Create a Pull Request at: **https://github.com/aswin1711/lms-java-project/compare**
